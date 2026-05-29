@@ -1,0 +1,15 @@
+VisionToll/
+├── backend/
+│   ├── app.py
+│   ├── ocr_engine.py
+│   └── requirements.txt
+├── frontend/
+│   ├── src/
+│   │   ├── App.js
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Dashboard.jsx
+│   │   └── index.css
+│   ├── package.json
+│   └── tailwind.config.js
+└── README.md
